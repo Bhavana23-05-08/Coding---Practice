@@ -66,9 +66,18 @@ Solved problems of Leetcode and HackerRank
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0709-to-lower-case](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0709-to-lower-case/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0278-first-bad-version/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
