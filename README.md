@@ -9,6 +9,7 @@ Solved problems of Leetcode and HackerRank
 | [0001-two-sum](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0001-two-sum/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0088-merge-sorted-array/) | Easy |
+| [0217-contains-duplicate](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0260-single-number-iii/) | Medium |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0674-longest-continuous-increasing-subsequence/) | Easy |
@@ -29,6 +30,7 @@ Solved problems of Leetcode and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0088-merge-sorted-array/) | Easy |
+| [0217-contains-duplicate](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -66,6 +68,7 @@ Solved problems of Leetcode and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0001-two-sum/) | Easy |
+| [0217-contains-duplicate](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0217-contains-duplicate/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
