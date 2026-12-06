@@ -77,6 +77,7 @@ Solved problems of Leetcode and HackerRank
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0709-to-lower-case](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0709-to-lower-case/) | Easy |
+| [1592-rearrange-spaces-between-words](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1592-rearrange-spaces-between-words/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
