@@ -18,6 +18,7 @@ Solved problems of Leetcode and HackerRank
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0674-longest-continuous-increasing-subsequence/) | Easy |
 | [0704-binary-search](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0704-binary-search/) | Easy |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
+| [0867-transpose-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0867-transpose-matrix/) | Easy |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -67,6 +68,7 @@ Solved problems of Leetcode and HackerRank
 | [0074-search-a-2d-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
+| [0867-transpose-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0867-transpose-matrix/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,6 +112,7 @@ Solved problems of Leetcode and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
+| [0867-transpose-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0867-transpose-matrix/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
