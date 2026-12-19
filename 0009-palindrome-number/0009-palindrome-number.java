@@ -3,7 +3,7 @@ class Solution {
         int n = x;
         int rev = 0;
         int rem = 0;
-        if(x<0 || ( x%10 ==0 && x!=0)){
+        if(x<0){
             return false;
         }
             while(x > 0){
