@@ -17,21 +17,6 @@ class Solution {
         if(count<=k){
             return 0;
         }
-       /* int[] freq1 = new int[count];
-        int x=0;
-        for(int num:freq){
-            if(num!=0){
-                freq1[x++]=num;
-            }
-        }
-        Arrays.sort(freq1);
-        int res = 0;
-        int p= 0;
-        while(count!=k){
-            res += freq1[p++];
-            count--;
-        }
-        return res;*/
         int res=0;
         int p=0;
         Arrays.sort(freq);
