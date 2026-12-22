@@ -5,7 +5,6 @@ class Solution {
         }
         int[] freq = new int[26];
         int count = 0;
-        int min_value=Integer.MAX_VALUE;
         for(int i=0;i<s.length();i++){
             char ch = s.charAt(i);
             freq[ch-'a']++;
@@ -18,8 +17,7 @@ class Solution {
         if(count<=k){
             return 0;
         }
-        //Arrays.sort(freq,0,count);
-        int[] freq1 = new int[count];
+       int[] freq1 = new int[count];
         int x=0;
         for(int num:freq){
             if(num!=0){
