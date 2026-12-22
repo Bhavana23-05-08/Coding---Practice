@@ -5,7 +5,7 @@ class Solution {
         }
         int[] freq = new int[26];
         int count = 0;
-        //int min_value=Integer.MAX_VALUE;
+        int min_value=Integer.MAX_VALUE;
         for(int i=0;i<s.length();i++){
             char ch = s.charAt(i);
             freq[ch-'a']++;
