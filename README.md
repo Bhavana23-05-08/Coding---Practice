@@ -30,6 +30,7 @@ Solved problems of Leetcode and HackerRank
 | [0260-single-number-iii](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -63,6 +64,7 @@ Solved problems of Leetcode and HackerRank
 | [0069-sqrtx](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0069-sqrtx/) | Easy |
 | [0263-ugly-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -97,6 +99,7 @@ Solved problems of Leetcode and HackerRank
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,6 +118,7 @@ Solved problems of Leetcode and HackerRank
 | [0088-merge-sorted-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0088-merge-sorted-array/) | Easy |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
