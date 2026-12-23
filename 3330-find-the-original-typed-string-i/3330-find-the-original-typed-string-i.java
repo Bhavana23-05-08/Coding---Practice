@@ -5,7 +5,6 @@ class Solution {
             if( word.charAt(i)== word.charAt(i-1)){
                 sum++;
             }
-           
         }
         
         return sum;
