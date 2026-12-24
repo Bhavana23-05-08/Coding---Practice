@@ -100,6 +100,7 @@ Solved problems of Leetcode and HackerRank
 | [0125-valid-palindrome](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0443-string-compression](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0443-string-compression/) | Medium |
 | [0709-to-lower-case](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0709-to-lower-case/) | Easy |
 | [1592-rearrange-spaces-between-words](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1592-rearrange-spaces-between-words/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -123,6 +124,7 @@ Solved problems of Leetcode and HackerRank
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0125-valid-palindrome/) | Easy |
+| [0443-string-compression](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0443-string-compression/) | Medium |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
