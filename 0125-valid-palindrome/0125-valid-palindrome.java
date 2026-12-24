@@ -1,15 +1,23 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        StringBuilder sb = new StringBuilder(s.length());
-        for(int i=0;i<s.length();i++){
-            char ch = s.charAt(i);
-            if(Character.isLetterOrDigit(ch)){
-                sb.append(ch);
+        int st = 0;
+        int e = s.length()-1;
+        while(st<=e){
+            char f = s.charAt(st);
+            char l = s.charAt(e);
+            if(!Character.isLetterOrDigit(f)){
+                st++;
+            }
+            else if(!Character.isLetterOrDigit(l)){
+                e--;
+            }else{
+                if(Character.toLowerCase(f)!=Character.toLowerCase(l)){
+                    return false;
+                }
+                st++;
+                e--;
             }
         }
-        if((sb.toString().toLowerCase()).equals(sb.reverse().toString().toLowerCase())){
-            return true;
-        }
-        return false;
+        return true;
     }
 }
