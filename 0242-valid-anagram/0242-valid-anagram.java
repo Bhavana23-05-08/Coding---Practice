@@ -5,10 +5,8 @@ class Solution {
         }
         int[] freq = new int[26];
         for(int i=0;i<s.length();i++){
-            char ch = s.charAt(i);
-            char ch1=t.charAt(i);
-            freq[ch-'a']++;
-            freq[ch1-'a']--;
+            freq[s.charAt(i)-'a']++;
+            freq[t.charAt(i)-'a']--;
         }
         for(int num:freq){
             if(num!=0){
