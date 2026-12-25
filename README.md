@@ -102,6 +102,7 @@ Solved problems of Leetcode and HackerRank
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0443-string-compression](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0443-string-compression/) | Medium |
 | [0709-to-lower-case](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0709-to-lower-case/) | Easy |
+| [1507-reformat-date](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1507-reformat-date/) | Easy |
 | [1592-rearrange-spaces-between-words](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1592-rearrange-spaces-between-words/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3330-find-the-original-typed-string-i/) | Easy |
