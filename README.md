@@ -7,6 +7,7 @@ Solved problems of Leetcode and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -96,6 +97,7 @@ Solved problems of Leetcode and HackerRank
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0125-valid-palindrome](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
@@ -156,4 +158,8 @@ Solved problems of Leetcode and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
