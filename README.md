@@ -111,6 +111,7 @@ Solved problems of Leetcode and HackerRank
 | [1592-rearrange-spaces-between-words](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1592-rearrange-spaces-between-words/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3330-find-the-original-typed-string-i/) | Easy |
+| [3498-reverse-degree-of-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Interactive
@@ -139,6 +140,7 @@ Solved problems of Leetcode and HackerRank
 | ------- | ------- |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0867-transpose-matrix/) | Easy |
+| [3498-reverse-degree-of-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
