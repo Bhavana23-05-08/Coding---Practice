@@ -10,6 +10,7 @@ Solved problems of Leetcode and HackerRank
 | [0014-longest-common-prefix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0088-merge-sorted-array/) | Easy |
+| [0118-pascals-triangle](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0169-majority-element](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0217-contains-duplicate/) | Easy |
@@ -155,6 +156,7 @@ Solved problems of Leetcode and HackerRank
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0118-pascals-triangle](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
