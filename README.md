@@ -32,6 +32,7 @@ Solved problems of Leetcode and HackerRank
 | ------- | ------- |
 | [0260-single-number-iii](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
+| [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Union-Find
@@ -46,6 +47,7 @@ Solved problems of Leetcode and HackerRank
 | [0217-contains-duplicate](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
+| [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -97,6 +99,7 @@ Solved problems of Leetcode and HackerRank
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
@@ -109,6 +112,7 @@ Solved problems of Leetcode and HackerRank
 | [0151-reverse-words-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
 | [0392-is-subsequence](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0443-string-compression/) | Medium |
 | [0709-to-lower-case](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0709-to-lower-case/) | Easy |
