@@ -116,6 +116,7 @@ Solved problems of Leetcode and HackerRank
 | [0392-is-subsequence](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0443-string-compression/) | Medium |
 | [0709-to-lower-case](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0709-to-lower-case/) | Easy |
+| [1163-last-substring-in-lexicographical-order](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1163-last-substring-in-lexicographical-order/) | Hard |
 | [1507-reformat-date](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1507-reformat-date/) | Easy |
 | [1592-rearrange-spaces-between-words](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1592-rearrange-spaces-between-words/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -144,6 +145,7 @@ Solved problems of Leetcode and HackerRank
 | [0392-is-subsequence](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0443-string-compression/) | Medium |
 | [0832-flipping-an-image](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0832-flipping-an-image/) | Easy |
+| [1163-last-substring-in-lexicographical-order](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1163-last-substring-in-lexicographical-order/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Simulation
@@ -185,4 +187,8 @@ Solved problems of Leetcode and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+## Lyndon Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1163-last-substring-in-lexicographical-order](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1163-last-substring-in-lexicographical-order/) | Hard |
 <!---LeetCode Topics End-->
