@@ -8,7 +8,7 @@ class Solution {
                 arr[k++] = Character.getNumericValue(ch);
             }
         }
-        if(k==0){
+        if(k<2){
             return -1;
         }
         Arrays.sort(arr,0,k);
