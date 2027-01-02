@@ -101,6 +101,7 @@ Solved problems of Leetcode and HackerRank
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
@@ -122,6 +123,7 @@ Solved problems of Leetcode and HackerRank
 | [1163-last-substring-in-lexicographical-order](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1163-last-substring-in-lexicographical-order/) | Hard |
 | [1507-reformat-date](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1507-reformat-date/) | Easy |
 | [1592-rearrange-spaces-between-words](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1592-rearrange-spaces-between-words/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3498-reverse-degree-of-a-string/) | Easy |
