@@ -1,9 +1,9 @@
 class Solution {
     public int secondHighest(String s) {
-        char[] chars=s.toCharArray();
+        //char[] chars=s.toCharArray();
         int[] arr = new int[s.length()];
         int k=0;
-        for(char ch:chars){
+        for(char ch:s.toCharArray()){
             if(ch>='0' && ch<='9'){
                 arr[k++] = Character.getNumericValue(ch);
             }
