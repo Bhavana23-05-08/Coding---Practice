@@ -99,6 +99,7 @@ Solved problems of Leetcode and HackerRank
 | [0217-contains-duplicate](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
+| [0383-ransom-note](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -115,6 +116,7 @@ Solved problems of Leetcode and HackerRank
 | [0151-reverse-words-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
 | [0392-is-subsequence](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0392-is-subsequence/) | Easy |
@@ -164,6 +166,7 @@ Solved problems of Leetcode and HackerRank
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0169-majority-element/) | Easy |
+| [0383-ransom-note](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
