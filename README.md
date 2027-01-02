@@ -69,6 +69,7 @@ Solved problems of Leetcode and HackerRank
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0009-palindrome-number/) | Easy |
 | [0069-sqrtx](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0069-sqrtx/) | Easy |
+| [0168-excel-sheet-column-title](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0263-ugly-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0268-missing-number/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
@@ -111,6 +112,7 @@ Solved problems of Leetcode and HackerRank
 | [0058-length-of-last-word](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0168-excel-sheet-column-title](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0242-valid-anagram](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Bhavana23-05-08/Coding---Practice/tree/main/0389-find-the-difference/) | Easy |
